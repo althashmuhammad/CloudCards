@@ -1,0 +1,14 @@
+# CloudCard Apache Configuration
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /ProfileCards/
+
+    # Future subdomain support placeholder
+    # RewriteCond %{HTTP_HOST} ^([a-z0-9-]+)\.cloudcard\.com$ [NC]
+    # RewriteRule ^$ profile.php?user=%1 [L,QSA]
+</IfModule>
+
+ErrorDocument 404 /ProfileCards/404.php
+ErrorDocument 403 /ProfileCards/403.php
+ErrorDocument 500 /ProfileCards/500.php

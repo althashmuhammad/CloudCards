@@ -1,0 +1,12 @@
+# User uploads
+uploads/certificates/*
+!uploads/certificates/.gitkeep
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
